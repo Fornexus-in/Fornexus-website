@@ -3,19 +3,7 @@
   command = "npm run build"
   publish = "dist"
 
-# Old / alternate domains -> https://fornexus.in (needs each domain added to this Netlify site)
-[[redirects]]
-  from = "https://fornexus.tech/*"
-  to = "https://fornexus.in/:splat"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "https://www.fornexus.tech/*"
-  to = "https://fornexus.in/:splat"
-  status = 301
-  force = true
-
+# www -> apex
 [[redirects]]
   from = "https://www.fornexus.in/*"
   to = "https://fornexus.in/:splat"
