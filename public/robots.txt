@@ -1,0 +1,9 @@
+# Robots.txt for FORNEXUS
+# https://fornexus.in
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://fornexus.in/sitemap.xml
+

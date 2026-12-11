@@ -1,0 +1,34 @@
+[build]
+  base = "."
+  command = "npm run build"
+  publish = "dist"
+
+# Old / alternate domains -> https://fornexus.in (needs each domain added to this Netlify site)
+[[redirects]]
+  from = "https://fornexus.tech/*"
+  to = "https://fornexus.in/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.fornexus.tech/*"
+  to = "https://fornexus.in/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.fornexus.in/*"
+  to = "https://fornexus.in/:splat"
+  status = 301
+  force = true
+
+# Vite file names contain a hash, so they can be cached for a year.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assests/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

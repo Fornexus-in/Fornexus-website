@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Keep Tailwind v3 behaviour that v4 changed (the site was designed with v3). */
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}

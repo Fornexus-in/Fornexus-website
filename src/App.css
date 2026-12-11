@@ -1,0 +1,233 @@
+/* All site styles live in the components layer so Tailwind utilities
+   (hidden, md:flex, ...) can override them, e.g. `btn-primary hidden`. */
+@layer components {
+:root {
+  --bg: #FAFAF9;
+  --bg-alt: #F3F3EF;
+  --text: #111111;
+  --text-muted: #6B6B65;
+  --accent: #0B5E4E;
+  --accent-hover: #094D40;
+  --border: #E2E2DC;
+  --white: #FFFFFF;
+  --radius: 6px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Scroll Reveal ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Eyebrow label ── */
+.eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 13px 26px;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s ease;
+  white-space: nowrap;
+}
+.btn-primary:hover {
+  background: var(--accent-hover);
+}
+.btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 13px 26px;
+  border-radius: var(--radius);
+  border: 1.5px solid var(--border);
+  cursor: pointer;
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+  white-space: nowrap;
+}
+.btn-outline:hover {
+  border-color: var(--text);
+  background: #F5F5F2;
+}
+
+/* ── Section divider ── */
+.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 0;
+}
+
+/* ── Service row item ── */
+.service-row {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 40px;
+  align-items: start;
+  padding: 40px 0;
+  border-top: 1px solid var(--border);
+  transition: background 0.2s ease;
+}
+.service-row:last-child {
+  border-bottom: 1px solid var(--border);
+}
+@media (max-width: 768px) {
+  .service-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 28px 0;
+  }
+}
+
+/* ── Step cards (How It Works) ── */
+.step-card {
+  padding: 40px 36px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.step-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 20px rgba(11, 94, 78, 0.08);
+}
+
+/* ── Contact channel button ── */
+.contact-channel {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 26px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--white);
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  text-align: left;
+  width: 100%;
+  text-decoration: none;
+}
+.contact-channel:hover {
+  border-color: var(--accent);
+  box-shadow: 0 2px 12px rgba(11, 94, 78, 0.08);
+}
+
+/* ── AI Chat ── */
+.chat-window {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+.chat-header {
+  background: var(--accent);
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-message-ai {
+  background: var(--bg-alt);
+  color: var(--text);
+  border-radius: 0 10px 10px 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 80%;
+}
+
+.chat-message-user {
+  background: var(--accent);
+  color: #fff;
+  border-radius: 10px 0 10px 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 80%;
+}
+
+.chat-input {
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.chat-input:focus {
+  border-color: var(--accent);
+}
+
+/* ── Header nav link ── */
+.nav-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #555550;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.nav-link:hover {
+  color: var(--text);
+}
+
+/* ── Value item (About) ── */
+.value-item {
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+}
+.value-item:last-child {
+  border-bottom: 1px solid var(--border);
+}
+}
