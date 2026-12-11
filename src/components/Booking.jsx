@@ -28,7 +28,7 @@ const FALLBACK_URL =
         'an honest assessment of what\'s possible and what it would take.\n\n' +
         'FORNEXUS team will be in touch to confirm the time.'
     ) +
-    '&add=' + encodeURIComponent('fornexus94@gmail.com') +
+    '&add=' + encodeURIComponent('contact@fornexus.in') +
     '&crm=AVAILABLE';
 
 const BOOKING_HREF = CALENDAR_BOOKING_URL || FALLBACK_URL;
@@ -41,7 +41,7 @@ function Booking() {
     };
 
     const copyMeet = () => {
-        navigator.clipboard.writeText('fornexus94@gmail.com').then(() => {
+        navigator.clipboard.writeText('contact@fornexus.in').then(() => {
             setCopied(true);
             setTimeout(() => setCopied(false), 2000);
         });

@@ -5,11 +5,11 @@ function AIAgent() {
         const responses = {
             service: 'We build four types of AI agents:\n\n1. Customer Support Agents — 24/7 query resolution on WhatsApp, web, and more\n2. Voice Agents — AI that speaks, handles inbound calls and makes outbound follow-ups\n3. Data Analysis Agents — insights and reports from your data, on demand\n4. Workflow Automation — remove manual steps end-to-end\n\nWhich area interests you most?',
             demo: 'The fastest way to see our work is a quick call. Message us on WhatsApp at +91 63805 96859 and we\'ll set one up — usually same day.',
-            contact: 'Best ways to reach us:\n\nWhatsApp: +91 63805 96859 (fastest)\nEmail: fornexus94@gmail.com\nInstagram: @for.nexus\nLinkedIn: /company/fornexus\n\nWe\'re available Mon–Sat, 9 AM–8 PM IST.',
+            contact: 'Best ways to reach us:\n\nWhatsApp: +91 63805 96859 (fastest)\nEmail: contact@fornexus.in\nInstagram: @for.nexus\nLinkedIn: /company/fornexus\n\nWe\'re available Mon–Sat, 9 AM–8 PM IST.',
             process: 'Our process has three stages:\n\n01 Discovery — we map your needs and define scope\n02 Build & Train — we develop and train the agent on your data\n03 Deploy & Optimise — we go live and keep improving\n\nMost projects take 2–4 weeks from start to launch.',
             custom: 'Yes, everything we build is custom. We don\'t use off-the-shelf templates. Tell us your use case on WhatsApp (+91 63805 96859) and we\'ll assess what\'s possible.',
             price: 'We scope every project individually — reach out on WhatsApp (+91 63805 96859) and we\'ll have a quick conversation about what\'s involved. We respond within minutes.',
-            default: 'Happy to help. For a detailed answer, the fastest route is WhatsApp (+91 63805 96859) — our team typically responds within minutes. You can also email fornexus94@gmail.com.',
+            default: 'Happy to help. For a detailed answer, the fastest route is WhatsApp (+91 63805 96859) — our team typically responds within minutes. You can also email contact@fornexus.in.',
         };
 
         const q = question.toLowerCase();
@@ -50,7 +50,7 @@ function AIAgent() {
         } catch {
             setMessages(prev => [...prev, {
                 role: 'assistant',
-                content: 'Something went wrong. Please reach us directly on WhatsApp: +91 63805 96859 or email fornexus94@gmail.com.'
+                content: 'Something went wrong. Please reach us directly on WhatsApp: +91 63805 96859 or email contact@fornexus.in.'
             }]);
         } finally {
             setIsLoading(false);

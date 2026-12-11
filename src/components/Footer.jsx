@@ -113,7 +113,7 @@ function Footer() {
                                     </a>
                                 ))}
                                 <a
-                                    href="mailto:fornexus94@gmail.com"
+                                    href="mailto:contact@fornexus.in"
                                     style={{
                                         fontSize: '14px',
                                         color: '#CACAC5',
@@ -123,7 +123,7 @@ function Footer() {
                                     onMouseEnter={e => e.target.style.color = '#FFFFFF'}
                                     onMouseLeave={e => e.target.style.color = '#CACAC5'}
                                 >
-                                    fornexus94@gmail.com
+                                    contact@fornexus.in
                                 </a>
                             </div>
                         </div>
@@ -131,8 +131,8 @@ function Footer() {
                 </div>
 
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
-                    <p style={{ fontSize: '13px', color: '#888882' }}>
-                        © 2025 FORNEXUS. All rights reserved.
+                    <p style={{ fontSize: '13px', color: '#888882' }} suppressHydrationWarning>
+                        © {new Date().getFullYear()} FORNEXUS. All rights reserved.
                     </p>
                     <p style={{ fontSize: '13px', color: '#888882' }}>
                         India · fornexus.in
