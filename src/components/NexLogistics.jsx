@@ -1,3 +1,5 @@
+import Questions from './Questions';
+import { faqs } from '../faqs';
 import { earlyAccessLink } from '../links';
 
 function NexLogistics() {
@@ -87,6 +89,7 @@ function NexLogistics() {
                         />
                     </div>
                 </div>
+            <Questions title="Questions about NexLogistics AI" items={faqs.nexlogistics} />
         </>
     );
 }

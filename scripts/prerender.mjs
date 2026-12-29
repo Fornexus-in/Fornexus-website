@@ -10,7 +10,7 @@ const dist = path.join(root, 'dist')
 const ssrDir = path.join(root, 'dist-ssr')
 const site = 'https://fornexus.in'
 
-const { render, pages } = await import(pathToFileURL(path.join(ssrDir, 'entry-server.js')).href)
+const { render, pages, structuredData, llmsText } = await import(pathToFileURL(path.join(ssrDir, 'entry-server.js')).href)
 const template = await readFile(path.join(dist, 'index.html'), 'utf-8')
 
 const escape = (text) => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;')
@@ -34,13 +34,15 @@ for (const page of pages) {
     html = swap(html, new RegExp(`<meta ${kind}="${key}:description"[^>]*>`), `<meta ${kind}="${key}:description" content="${description}" />`)
     html = swap(html, new RegExp(`<meta ${kind}="${key}:url"[^>]*>`), `<meta ${kind}="${key}:url" content="${url}" />`)
   }
-  // Google wants this data only on the page that shows the same content.
-  if (page.id !== 'services') html = swap(html, /<!-- Structured Data - Service -->\s*<script[^>]*>[\s\S]*?<\/script>/, '')
+  const data = JSON.stringify(structuredData(page)).replaceAll('<', '\\u003c')
+  html = swap(html, /<!--structured-data-->/, `<script type="application/ld+json">${data}</script>`)
 
   const content = render(page.id)
   html = swap(html, /<div id="root"><\/div>/, `<div id="root">${content}</div>`)
   await writeFile(path.join(dist, page.file), html)
   console.log(`prerender: ${page.file}, ${content.length} characters of HTML`)
 }
+
+await writeFile(path.join(dist, 'llms.txt'), llmsText())
 
 await rm(ssrDir, { recursive: true, force: true })

@@ -1,3 +1,5 @@
+import Questions from './Questions';
+import { faqs } from '../faqs';
 import { earlyAccessLink } from '../links';
 
 const screens = [
@@ -81,6 +83,7 @@ function Nyc() {
                     </ul>
                 </div>
             </div>
+            <Questions title="Questions about NYC" items={faqs.nyc} />
         </>
     );
 }

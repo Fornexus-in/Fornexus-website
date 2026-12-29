@@ -7,10 +7,12 @@ import Services from './components/Services';
 import Industries from './components/Industries';
 import HowItWorks from './components/HowItWorks';
 import About from './components/About';
+import Questions from './components/Questions';
 import Booking from './components/Booking';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import AIAgent from './components/AIAgent';
+import { faqs } from './faqs';
 import './App.css';
 import './Home.css';
 
@@ -52,6 +54,11 @@ function App({ pageId }) {
             <Services />
             <Industries />
             <HowItWorks />
+            <section className="home-section is-alt">
+              <div className="wrap">
+                <Questions title="Questions about custom AI agents" items={faqs.services} />
+              </div>
+            </section>
           </>
         )}
         <Booking />

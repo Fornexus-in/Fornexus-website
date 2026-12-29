@@ -327,6 +327,36 @@
   border-radius: 36px;
 }
 
+/* ── Questions and answers ── */
+.product-panel .questions {
+  margin-top: clamp(64px, 8vw, 112px);
+}
+.questions h2 {
+  font-size: clamp(28px, 3.6vw, 44px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+.question-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 36px clamp(32px, 6vw, 96px);
+  margin-top: clamp(28px, 3vw, 44px);
+}
+.question-list h3 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+.question-list p {
+  max-width: 38em;
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #5f5f59;
+}
+
 /* ── NYC phones ── */
 .two-lists {
   display: grid;

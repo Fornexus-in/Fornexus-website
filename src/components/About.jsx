@@ -5,8 +5,9 @@ function About() {
                 <h2>One team in India, building both.</h2>
                 <div className="about-text">
                     <p>
-                        We look for everyday work that still runs on phone calls, messages and paper,
-                        and build software that makes it simple.
+                        FORNEXUS is an AI product company in India. We build NexLogistics AI for
+                        transport companies and NYC (Near You Care) for home appliance repair,
+                        and custom AI agents for other businesses.
                     </p>
                     <p>
                         What we learn from our own products goes into the agents we build for you.
