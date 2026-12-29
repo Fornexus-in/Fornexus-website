@@ -1,132 +1,69 @@
+const choices = [
+    { href: '/products', title: 'Our products', text: 'Software for transport and home repair' },
+    { href: '/services', title: 'Custom AI agents', text: 'Built for the way your business works' },
+];
+
 function Hero() {
-    const clientTypes = ['E-commerce', 'Real Estate', 'Clinics', 'Restaurants', 'Education', 'Recruitment'];
-
     return (
-        <main
-            style={{
-                position: 'relative',
-                paddingTop: '160px',
-                paddingBottom: '100px',
-                overflow: 'hidden',
-                backgroundColor: 'var(--bg)',
-            }}
-        >
-            {/* Signature typographic watermark */}
-            <div
-                aria-hidden="true"
-                style={{
-                    position: 'absolute',
-                    top: '50%',
-                    left: '50%',
-                    transform: 'translate(-50%, -50%)',
-                    fontSize: 'clamp(100px, 16vw, 260px)',
-                    fontWeight: 900,
-                    letterSpacing: '-0.04em',
-                    color: '#EBEBEA',
-                    whiteSpace: 'nowrap',
-                    pointerEvents: 'none',
-                    userSelect: 'none',
-                    lineHeight: 1,
-                    zIndex: 0,
-                }}
-            >
-                FORNEXUS
-            </div>
-
-            <div
-                style={{
-                    position: 'relative',
-                    zIndex: 1,
-                    maxWidth: '1280px',
-                    margin: '0 auto',
-                    padding: '0 32px',
-                    textAlign: 'center',
-                }}
-            >
-                <span className="eyebrow reveal">AI Automation Company · India</span>
-
-                <h1
-                    className="reveal"
-                    style={{
-                        fontSize: 'clamp(42px, 6vw, 80px)',
-                        fontWeight: 800,
-                        lineHeight: 1.06,
-                        letterSpacing: '-0.035em',
-                        color: 'var(--text)',
-                        maxWidth: '940px',
-                        margin: '0 auto 24px',
-                    }}
-                >
-                    Stop Losing Hours
-                    <br />
-                    to Manual Work
-                    <br />
-                    with AI Agents.
-                </h1>
-
-                <p
-                    className="reveal"
-                    style={{
-                        fontSize: '17px',
-                        lineHeight: 1.75,
-                        color: 'var(--text-muted)',
-                        maxWidth: '520px',
-                        margin: '0 auto 16px',
-                    }}
-                >
-                    We build custom AI agents that handle customer support, data processing,
-                    and repetitive workflows — cutting costs and response times without adding
-                    headcount.
-                </p>
-
-                <div className="reveal" style={{ display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap' }}>
-                    <a href="#book" className="btn-primary">
-                        Start a Project
-                        <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 12h14M12 5l7 7-7 7" />
-                        </svg>
-                    </a>
-                    <a href="#services" className="btn-outline">
-                        See What We Build
-                    </a>
+        <section className="hero">
+            <div className="wrap">
+                <div className="hero-head">
+                    <h1>AI that takes the <span className="hero-word">busywork</span> off your day.</h1>
+                    <ul className="hero-choices">
+                        {choices.map(({ href, title, text }) => (
+                            <li key={href}>
+                                <a href={href}>
+                                    <span>
+                                        <strong>{title}</strong>
+                                        {text}
+                                    </span>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                        <path d="M5 12h14M13 6l6 6-6 6" />
+                                    </svg>
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
                 </div>
 
-                {/* Who we work with */}
-                <div
-                    className="reveal"
-                    style={{
-                        marginTop: '60px',
-                        paddingTop: '32px',
-                        borderTop: '1px solid var(--border)',
-                        display: 'flex',
-                        flexWrap: 'wrap',
-                        justifyContent: 'center',
-                        alignItems: 'center',
-                        gap: '8px 24px',
-                    }}
-                >
-                    <span style={{ fontSize: '11px', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--text-muted)' }}>
-                        Works for
-                    </span>
-                    {clientTypes.map((type, i) => (
-                        <span
-                            key={i}
-                            style={{
-                                fontSize: '13px',
-                                fontWeight: 500,
-                                color: 'var(--text-muted)',
-                                padding: '5px 14px',
-                                border: '1px solid var(--border)',
-                                borderRadius: '100px',
-                                backgroundColor: 'var(--bg)',
-                            }}
-                        >
-                            {type}
-                        </span>
-                    ))}
+                <div className="tiles">
+                    <a href="/products#nexlogistics" className="tile">
+                        <div className="tile-text">
+                            <h2>NexLogistics AI</h2>
+                            <p>For transport companies. Send a load to your drivers, read their replies and choose who takes it.</p>
+                            <span className="tile-link">See the product</span>
+                        </div>
+                        <picture className="tile-screen">
+                            <source
+                                media="(max-width: 640px)"
+                                srcSet="/assests/products/nexlogistics-overview-phone.webp"
+                                width="640"
+                                height="1247"
+                            />
+                            <img
+                                src="/assests/products/nexlogistics-overview.webp"
+                                width="2040"
+                                height="1275"
+                                fetchPriority="high"
+                                alt="NexLogistics AI dashboard with loads, income, profit and the loads that need the dispatcher"
+                            />
+                        </picture>
+                    </a>
+                    <a href="/products#nyc" className="tile is-dark">
+                        <div className="tile-text">
+                            <h2>NYC (Near You Care)</h2>
+                            <p>For homes. Book a repair for your AC, fridge or washing machine, and approve the price first.</p>
+                            <span className="tile-link">See the product</span>
+                        </div>
+                        <div className="tile-phones">
+                            <img src="/assests/products/nyc-track.webp" width="600" height="1333" alt="NYC app: the technician on the way, on a map" />
+                            <img src="/assests/products/nyc-estimate.webp" width="600" height="1333" alt="NYC app: the repair price, waiting for approval" />
+                        </div>
+                    </a>
                 </div>
+                <p className="screen-note">Both products are in development. Screens show sample data.</p>
             </div>
-        </main>
+        </section>
     );
 }
 

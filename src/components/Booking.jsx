@@ -52,14 +52,14 @@ function Booking() {
             id="book"
             style={{
                 backgroundColor: 'var(--accent)',
-                padding: '80px 0',
+                padding: 'clamp(72px, 9vw, 128px) 0',
             }}
         >
             <div
                 style={{
                     maxWidth: '1280px',
                     margin: '0 auto',
-                    padding: '0 32px',
+                    padding: '0 var(--gutter)',
                     display: 'grid',
                     gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
                     gap: '48px',
@@ -75,7 +75,7 @@ function Booking() {
                             fontWeight: 700,
                             letterSpacing: '0.14em',
                             textTransform: 'uppercase',
-                            color: 'rgba(255,255,255,0.6)',
+                            color: 'rgba(255,255,255,0.85)',
                             marginBottom: '16px',
                         }}
                     >
@@ -83,7 +83,7 @@ function Booking() {
                     </span>
                     <h2
                         style={{
-                            fontSize: 'clamp(26px, 3vw, 38px)',
+                            fontSize: 'clamp(30px, 4.2vw, 54px)',
                             fontWeight: 700,
                             letterSpacing: '-0.025em',
                             lineHeight: 1.2,
@@ -103,9 +103,9 @@ function Booking() {
                             maxWidth: '420px',
                         }}
                     >
-                        No commitment. We map your workflow, assess feasibility, and tell
-                        you honestly whether an AI agent will help — and exactly what
-                        it would take to build one.
+                        No commitment. Ask about early access to our products, or tell us about
+                        your workflow and we will say honestly whether a custom AI agent
+                        would help.
                     </p>
                 </div>
 
@@ -183,7 +183,7 @@ function Booking() {
                         </span>
                     </button>
 
-                    <p style={{ fontSize: '12px', color: 'rgba(255,255,255,0.5)', textAlign: 'center' }}>
+                    <p style={{ fontSize: '12px', color: 'rgba(255,255,255,0.85)', textAlign: 'center' }}>
                         Mon–Sat, 9 AM–8 PM IST · No spam, no sales calls
                     </p>
                 </div>

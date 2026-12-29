@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import Breadcrumb from './Breadcrumb';
 
 function Services() {
     const services = [
@@ -35,9 +36,9 @@ function Services() {
     return (
         <section
             id="services"
-            style={{ backgroundColor: 'var(--bg-alt)', padding: '100px 0' }}
+            style={{ backgroundColor: 'var(--bg-alt)', padding: '140px 0 100px' }}
         >
-            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 32px' }}>
+            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 var(--gutter)' }}>
 
                 {/* Section header */}
                 <div
@@ -52,8 +53,8 @@ function Services() {
                     }}
                 >
                     <div>
-                        <span className="eyebrow">What We Build</span>
-                        <h2
+                        <Breadcrumb page="Services" />
+                        <h1
                             style={{
                                 fontSize: 'clamp(28px, 3.5vw, 42px)',
                                 fontWeight: 700,
@@ -63,8 +64,8 @@ function Services() {
                                 maxWidth: '500px',
                             }}
                         >
-                            Four ways AI works for your business.
-                        </h2>
+                            Custom AI agents, built for your business.
+                        </h1>
                     </div>
                     <a
                         href="#contact"
@@ -79,7 +80,7 @@ function Services() {
                 <div
                     style={{
                         display: 'grid',
-                        gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+                        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 440px), 1fr))',
                         gap: '16px',
                     }}
                 >
@@ -129,7 +130,7 @@ function ServiceCard({ service }) {
             </span>
 
             {/* Title */}
-            <h3
+            <h2
                 style={{
                     fontSize: '20px',
                     fontWeight: 700,
@@ -141,7 +142,7 @@ function ServiceCard({ service }) {
                 }}
             >
                 {service.title}
-            </h3>
+            </h2>
 
             {/* Description */}
             <p

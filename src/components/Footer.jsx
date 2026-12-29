@@ -1,8 +1,9 @@
 function Footer() {
     const navLinks = [
-        { label: 'Services', href: '#services' },
-        { label: 'Process', href: '#how-it-works' },
-        { label: 'About', href: '#about' },
+        { label: 'Products', href: '/products' },
+        { label: 'Services', href: '/services' },
+        { label: 'Process', href: '/services#how-it-works' },
+        { label: 'About', href: '/#about' },
         { label: 'Contact', href: '#contact' },
     ];
 
@@ -35,7 +36,7 @@ function Footer() {
                 padding: '60px 0 40px',
             }}
         >
-            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 32px' }}>
+            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 var(--gutter)' }}>
                 <div
                     style={{
                         display: 'flex',
@@ -52,11 +53,14 @@ function Footer() {
                         <img
                             src="/assests/logo-light.png"
                             alt="FORNEXUS"
+                            width="327"
+                            height="138"
+                            loading="lazy"
                             style={{ height: '40px', width: 'auto', marginBottom: '12px', filter: 'brightness(0) invert(1)' }}
                         />
                         <p style={{ fontSize: '13px', lineHeight: 1.6, maxWidth: '260px', color: '#888882' }}>
-                            AI Automation Company · India<br />
-                            Building agents that work so your team doesn't have to.
+                            AI Product Company · India<br />
+                            The company behind NexLogistics AI and NYC.
                         </p>
                     </div>
 

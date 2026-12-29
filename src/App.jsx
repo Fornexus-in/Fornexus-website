@@ -1,18 +1,20 @@
 import { useEffect } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
+import HomeServices from './components/HomeServices';
+import Products from './components/Products';
 import Services from './components/Services';
 import Industries from './components/Industries';
 import HowItWorks from './components/HowItWorks';
 import About from './components/About';
-import FAQ from './components/FAQ';
 import Booking from './components/Booking';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import AIAgent from './components/AIAgent';
 import './App.css';
+import './Home.css';
 
-function App() {
+function App({ pageId }) {
   useEffect(() => {
     function reveal() {
       const reveals = document.querySelectorAll('.reveal');
@@ -23,6 +25,10 @@ function App() {
         }
       }
     }
+    // A link like /services#industries: go to that part once the page is drawn.
+    if (window.location.hash.length > 1) {
+      document.getElementById(window.location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
+    }
     window.addEventListener('scroll', reveal);
     reveal();
     return () => window.removeEventListener('scroll', reveal);
@@ -30,15 +36,27 @@ function App() {
 
   return (
     <div className="antialiased">
-      <Header />
-      <Hero />
-      <Services />
-      <Industries />
-      <HowItWorks />
-      <About />
-      <Booking />
-      <FAQ />
-      <Contact />
+      <a href="#main" className="skip-link">Skip to content</a>
+      <Header pageId={pageId} />
+      <main id="main" tabIndex={-1}>
+        {pageId === 'home' && (
+          <>
+            <Hero />
+            <HomeServices />
+            <About />
+          </>
+        )}
+        {pageId === 'products' && <Products />}
+        {pageId === 'services' && (
+          <>
+            <Services />
+            <Industries />
+            <HowItWorks />
+          </>
+        )}
+        <Booking />
+        <Contact />
+      </main>
       <Footer />
       <AIAgent />
     </div>

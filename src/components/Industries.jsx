@@ -155,7 +155,7 @@ function Industries() {
             id="industries"
             style={{ backgroundColor: 'var(--bg)', padding: '100px 0' }}
         >
-            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 32px' }}>
+            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 var(--gutter)' }}>
 
                 {/* Header */}
                 <div className="reveal" style={{ marginBottom: '56px' }}>

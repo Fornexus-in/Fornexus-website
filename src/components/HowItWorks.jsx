@@ -28,9 +28,9 @@ function HowItWorks() {
             id="how-it-works"
             style={{ backgroundColor: 'var(--bg)', padding: '100px 0' }}
         >
-            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 32px' }}>
+            <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 var(--gutter)' }}>
                 <div className="reveal" style={{ marginBottom: '64px' }}>
-                    <span className="eyebrow">Our Process</span>
+                    <span className="eyebrow">How Our Services Work</span>
                     <h2
                         style={{
                             fontSize: 'clamp(28px, 3.5vw, 42px)',
@@ -42,7 +42,7 @@ function HowItWorks() {
                             marginBottom: '12px',
                         }}
                     >
-                        From brief to live agent in 2–4 weeks.
+                        From brief to a live custom agent in 2–4 weeks.
                     </h2>
                     <p style={{ fontSize: '15px', lineHeight: 1.7, color: 'var(--text-muted)', maxWidth: '460px' }}>
                         A fixed scope, a fixed timeline, and one team who owns it start to finish.
