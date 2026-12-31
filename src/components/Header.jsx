@@ -11,6 +11,7 @@ function Header({ pageId }) {
     }, []);
 
     const navLinks = [
+        { label: 'Home', href: '/', page: 'home' },
         { label: 'Products', href: '/products', page: 'products' },
         { label: 'Services', href: '/services', page: 'services' },
         { label: 'Industries', href: '/services#industries' },

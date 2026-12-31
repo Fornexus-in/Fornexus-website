@@ -1,5 +1,6 @@
 function Footer() {
     const navLinks = [
+        { label: 'Home', href: '/' },
         { label: 'Products', href: '/products' },
         { label: 'Services', href: '/services' },
         { label: 'Process', href: '/services#how-it-works' },
@@ -117,7 +118,7 @@ function Footer() {
                                     </a>
                                 ))}
                                 <a
-                                    href="mailto:contact@fornexus.in"
+                                    href="mailto:fornexus94@gmail.com"
                                     style={{
                                         fontSize: '14px',
                                         color: '#CACAC5',
@@ -127,7 +128,7 @@ function Footer() {
                                     onMouseEnter={e => e.target.style.color = '#FFFFFF'}
                                     onMouseLeave={e => e.target.style.color = '#CACAC5'}
                                 >
-                                    contact@fornexus.in
+                                    fornexus94@gmail.com
                                 </a>
                             </div>
                         </div>

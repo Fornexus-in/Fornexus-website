@@ -6,11 +6,11 @@ function AIAgent() {
             product: 'We are building two products:\n\n1. NexLogistics AI — dispatch software for transport companies. It sends loads to drivers on WhatsApp, reads their replies and helps you choose the driver.\n2. NYC (Near You Care) — an app to book AC, fridge and washing machine repairs, with a partner app for technicians.\n\nBoth are still in development. For early access, use the contact form or WhatsApp +91 63805 96859.',
             service: 'As a service, we build four types of AI agents:\n\n1. Customer Support Agents — 24/7 query resolution on WhatsApp, web, and more\n2. Voice Agents — AI that speaks, handles inbound calls and makes outbound follow-ups\n3. Data Analysis Agents — insights and reports from your data, on demand\n4. Workflow Automation — remove manual steps end-to-end\n\nWhich area interests you most?',
             demo: 'The fastest way to see our work is a quick call. Message us on WhatsApp at +91 63805 96859 and we\'ll set one up — usually same day.',
-            contact: 'Best ways to reach us:\n\nWhatsApp: +91 63805 96859 (fastest)\nEmail: contact@fornexus.in\nInstagram: @for.nexus\nLinkedIn: /company/fornexus\n\nWe\'re available Mon–Sat, 9 AM–8 PM IST.',
+            contact: 'Best ways to reach us:\n\nWhatsApp: +91 63805 96859 (fastest)\nEmail: fornexus94@gmail.com\nInstagram: @for.nexus\nLinkedIn: /company/fornexus\n\nWe\'re available Mon–Sat, 9 AM–8 PM IST.',
             process: 'Our process for custom AI agents has three stages:\n\n01 Discovery — we map your needs and define scope\n02 Build & Train — we develop and train the agent on your data\n03 Deploy & Optimise — we go live and keep improving\n\nMost projects take 2–4 weeks from start to launch.',
             custom: 'Yes. Besides our own products, we build custom AI agents. We don\'t use off-the-shelf templates. Tell us your use case on WhatsApp (+91 63805 96859) and we\'ll assess what\'s possible.',
             price: 'Prices for our products are not announced yet. Custom AI agents are scoped individually — reach out on WhatsApp (+91 63805 96859) and we\'ll have a quick conversation about what\'s involved. We respond within minutes.',
-            default: 'Happy to help. For a detailed answer, the fastest route is WhatsApp (+91 63805 96859) — our team typically responds within minutes. You can also email contact@fornexus.in.',
+            default: 'Happy to help. For a detailed answer, the fastest route is WhatsApp (+91 63805 96859) — our team typically responds within minutes. You can also email fornexus94@gmail.com.',
         };
 
         const q = question.toLowerCase();
@@ -52,7 +52,7 @@ function AIAgent() {
         } catch {
             setMessages(prev => [...prev, {
                 role: 'assistant',
-                content: 'Something went wrong. Please reach us directly on WhatsApp: +91 63805 96859 or email contact@fornexus.in.'
+                content: 'Something went wrong. Please reach us directly on WhatsApp: +91 63805 96859 or email fornexus94@gmail.com.'
             }]);
         } finally {
             setIsLoading(false);
@@ -75,7 +75,7 @@ function AIAgent() {
                     aria-label="Open chat"
                     style={{
                         position: 'fixed',
-                        bottom: '28px',
+                        bottom: '72px', // above the "Powered by Netlify" badge
                         right: '28px',
                         zIndex: 50,
                         width: '52px',
@@ -106,7 +106,7 @@ function AIAgent() {
                     className="chat-window"
                     style={{
                         position: 'fixed',
-                        bottom: '28px',
+                        bottom: '72px', // above the "Powered by Netlify" badge
                         right: '28px',
                         zIndex: 50,
                         width: '360px',

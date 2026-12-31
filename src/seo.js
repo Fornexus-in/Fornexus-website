@@ -52,7 +52,7 @@ export function structuredData(page) {
       url: `${site}/`,
       logo: `${site}/assests/x1.png`,
       description: about,
-      email: 'contact@fornexus.in',
+      email: 'fornexus94@gmail.com',
       address: { '@type': 'PostalAddress', addressCountry: 'IN' },
       areaServed: { '@type': 'Country', name: 'India' },
       knowsAbout: ['AI agents', 'Workflow automation', 'Voice agents', 'Transport dispatch software'],
@@ -122,7 +122,7 @@ ${list(services)}
 
 ## Contact
 - WhatsApp: +91 63805 96859
-- Email: contact@fornexus.in
+- Email: fornexus94@gmail.com
 - Hours: Monday to Saturday, 9 am to 8 pm IST
 
 ## Questions about NexLogistics AI

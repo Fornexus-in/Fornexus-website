@@ -12,9 +12,9 @@ const channels = [
         ),
     },
     {
-        label: 'Email',
-        detail: 'contact@fornexus.in',
-        href: 'mailto:contact@fornexus.in?subject=FORNEXUS enquiry',
+        label: 'Gmail',
+        detail: 'fornexus94@gmail.com',
+        href: 'mailto:fornexus94@gmail.com?subject=FORNEXUS enquiry',
         icon: (
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
